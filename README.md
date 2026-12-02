@@ -141,9 +141,6 @@ diskwatch/
 ├── requirements.txt  # psutil
 ├── README.md
 ├── LICENSE           # MIT
-├── .gitignore
-├── .gitattributes
-└── .editorconfig
 ```
 
 ## Roadmap
