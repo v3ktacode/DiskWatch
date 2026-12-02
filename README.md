@@ -153,14 +153,6 @@ diskwatch/
 - [ ] Alerts (e.g. “process X wrote more than N GB in one hour”)
 - [ ] SSD wear estimation (TBW)
 
-## Contributing
-
-Issues and pull requests are welcome.
-
-1. Fork the repository
-2. Create a branch: `git checkout -b my-change`
-3. Commit your changes: `git commit -m "Describe the change"`
-4. Push and open a pull request
 
 ## Changelog
 
